@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+    <ul> {% for e in infos %} <li>{{ e }}</li>{% endfor %} </ul>
+    {% if infos %}
+    <h3>Le nombre d'elements dans la liste infos :{{ infos|length }}</h3>
+    {% else %} La liste infos donnee par la vue est vide {% endif %}
+</body>
+</html>
